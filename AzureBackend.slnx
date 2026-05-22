@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="AzureBackend.Application/AzureBackend.Application.csproj" Id="05434879-c3ef-4707-a143-39051c6a5bf7" />
+  <Project Path="AzureBackend.Domain/AzureBackend.Domain.csproj" Id="0412b633-7500-413e-8863-093cbc67fba2" />
+  <Project Path="AzureBackend.Infrastructure/AzureBackend.Infrastructure.csproj" Id="300db187-8fda-4224-a508-ecc766ef6a33" />
+  <Project Path="AzureBackend/AzureBackend.Function.csproj" />
+</Solution>
